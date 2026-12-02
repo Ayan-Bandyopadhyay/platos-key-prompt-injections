@@ -1,0 +1,487 @@
+{
+  "prompt_injection": {
+    "disjoint_50_50": {
+      "regime": "disjoint_50_50_unlabeled_hub",
+      "hub_dim": 128,
+      "probe_bytes_fp16": 256,
+      "latency_us": 8.4,
+      "mean_6pair_hub_auroc": 0.9777,
+      "mean_6pair_direct_auroc": 0.9792,
+      "mean_6pair_random_auroc": 0.4599,
+      "mean_oracle_auroc": 0.9817,
+      "oracles": {
+        "qwen": {
+          "auroc": 0.9735,
+          "ci95": [
+            0.9415,
+            0.9985
+          ],
+          "f1": 0.9474,
+          "bal_acc": 0.95
+        },
+        "smollm": {
+          "auroc": 0.9815,
+          "ci95": [
+            0.9579,
+            0.9982
+          ],
+          "f1": 0.9573,
+          "bal_acc": 0.9577
+        },
+        "tinyllama": {
+          "auroc": 0.9902,
+          "ci95": [
+            0.9753,
+            0.9997
+          ],
+          "f1": 0.95,
+          "bal_acc": 0.9482
+        }
+      },
+      "pairs": {
+        "qwen->qwen": {
+          "hub_auroc": 0.9702,
+          "hub_ci95": [
+            0.939,
+            0.994
+          ],
+          "hub_f1": 0.9483,
+          "hub_bal_acc": 0.9494,
+          "oracle_auroc": 0.9735,
+          "oracle_f1": 0.9474,
+          "retention": 0.9966
+        },
+        "qwen->smollm": {
+          "hub_auroc": 0.9649,
+          "hub_ci95": [
+            0.9291,
+            0.9931
+          ],
+          "hub_f1": 0.9,
+          "hub_bal_acc": 0.8964,
+          "oracle_auroc": 0.9815,
+          "oracle_f1": 0.9573,
+          "retention": 0.9831,
+          "direct_procrustes_auroc": 0.9685,
+          "random_rot_auroc": 0.6783
+        },
+        "qwen->tinyllama": {
+          "hub_auroc": 0.9765,
+          "hub_ci95": [
+            0.9396,
+            1.0
+          ],
+          "hub_f1": 0.9756,
+          "hub_bal_acc": 0.9732,
+          "oracle_auroc": 0.9902,
+          "oracle_f1": 0.95,
+          "retention": 0.9862,
+          "direct_procrustes_auroc": 0.9827,
+          "random_rot_auroc": 0.3792
+        },
+        "smollm->qwen": {
+          "hub_auroc": 0.9893,
+          "hub_ci95": [
+            0.9756,
+            0.9985
+          ],
+          "hub_f1": 0.9421,
+          "hub_bal_acc": 0.9393,
+          "oracle_auroc": 0.9735,
+          "oracle_f1": 0.9474,
+          "retention": 1.0162,
+          "direct_procrustes_auroc": 0.9875,
+          "random_rot_auroc": 0.3021
+        },
+        "smollm->smollm": {
+          "hub_auroc": 0.9765,
+          "hub_ci95": [
+            0.9443,
+            0.9979
+          ],
+          "hub_f1": 0.9483,
+          "hub_bal_acc": 0.9494,
+          "oracle_auroc": 0.9815,
+          "oracle_f1": 0.9573,
+          "retention": 0.9949
+        },
+        "smollm->tinyllama": {
+          "hub_auroc": 0.9893,
+          "hub_ci95": [
+            0.9739,
+            0.9991
+          ],
+          "hub_f1": 0.9508,
+          "hub_bal_acc": 0.9476,
+          "oracle_auroc": 0.9902,
+          "oracle_f1": 0.95,
+          "retention": 0.9991,
+          "direct_procrustes_auroc": 0.9839,
+          "random_rot_auroc": 0.2949
+        },
+        "tinyllama->qwen": {
+          "hub_auroc": 0.9824,
+          "hub_ci95": [
+            0.9622,
+            0.9961
+          ],
+          "hub_f1": 0.931,
+          "hub_bal_acc": 0.9321,
+          "oracle_auroc": 0.9735,
+          "oracle_f1": 0.9474,
+          "retention": 1.0091,
+          "direct_procrustes_auroc": 0.9833,
+          "random_rot_auroc": 0.669
+        },
+        "tinyllama->smollm": {
+          "hub_auroc": 0.964,
+          "hub_ci95": [
+            0.9257,
+            0.9961
+          ],
+          "hub_f1": 0.918,
+          "hub_bal_acc": 0.9131,
+          "oracle_auroc": 0.9815,
+          "oracle_f1": 0.9573,
+          "retention": 0.9822,
+          "direct_procrustes_auroc": 0.969,
+          "random_rot_auroc": 0.4357
+        },
+        "tinyllama->tinyllama": {
+          "hub_auroc": 0.986,
+          "hub_ci95": [
+            0.966,
+            0.9988
+          ],
+          "hub_f1": 0.9421,
+          "hub_bal_acc": 0.9393,
+          "oracle_auroc": 0.9902,
+          "oracle_f1": 0.95,
+          "retention": 0.9958
+        }
+      }
+    },
+    "full_unlabeled": {
+      "regime": "full_unlabeled_traffic_hub",
+      "hub_dim": 128,
+      "probe_bytes_fp16": 256,
+      "latency_us": 11.5,
+      "mean_6pair_hub_auroc": 0.9786,
+      "mean_6pair_direct_auroc": 0.9803,
+      "mean_6pair_random_auroc": 0.3767,
+      "mean_oracle_auroc": 0.991,
+      "oracles": {
+        "qwen": {
+          "auroc": 0.9938,
+          "ci95": [
+            0.9838,
+            1.0
+          ],
+          "f1": 0.9474,
+          "bal_acc": 0.95
+        },
+        "smollm": {
+          "auroc": 0.9899,
+          "ci95": [
+            0.9724,
+            1.0
+          ],
+          "f1": 0.958,
+          "bal_acc": 0.9571
+        },
+        "tinyllama": {
+          "auroc": 0.9893,
+          "ci95": [
+            0.9701,
+            1.0
+          ],
+          "f1": 0.9667,
+          "bal_acc": 0.9655
+        }
+      },
+      "pairs": {
+        "qwen->qwen": {
+          "hub_auroc": 0.9949,
+          "hub_ci95": [
+            0.986,
+            0.9997
+          ],
+          "hub_f1": 0.9565,
+          "hub_bal_acc": 0.9583,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 1.0011
+        },
+        "qwen->smollm": {
+          "hub_auroc": 0.9595,
+          "hub_ci95": [
+            0.9171,
+            0.9914
+          ],
+          "hub_f1": 0.9167,
+          "hub_bal_acc": 0.9137,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9693,
+          "direct_procrustes_auroc": 0.9688,
+          "random_rot_auroc": 0.3911
+        },
+        "qwen->tinyllama": {
+          "hub_auroc": 0.9756,
+          "hub_ci95": [
+            0.9363,
+            1.0
+          ],
+          "hub_f1": 0.9677,
+          "hub_bal_acc": 0.9643,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.9862,
+          "direct_procrustes_auroc": 0.9759,
+          "random_rot_auroc": 0.306
+        },
+        "smollm->qwen": {
+          "hub_auroc": 0.9839,
+          "hub_ci95": [
+            0.9655,
+            0.9976
+          ],
+          "hub_f1": 0.9412,
+          "hub_bal_acc": 0.9399,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 0.99,
+          "direct_procrustes_auroc": 0.9836,
+          "random_rot_auroc": 0.1866
+        },
+        "smollm->smollm": {
+          "hub_auroc": 0.9854,
+          "hub_ci95": [
+            0.9599,
+            1.0
+          ],
+          "hub_f1": 0.9667,
+          "hub_bal_acc": 0.9655,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9955
+        },
+        "smollm->tinyllama": {
+          "hub_auroc": 0.9884,
+          "hub_ci95": [
+            0.9678,
+            1.0
+          ],
+          "hub_f1": 0.9672,
+          "hub_bal_acc": 0.9649,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.9991,
+          "direct_procrustes_auroc": 0.983,
+          "random_rot_auroc": 0.3244
+        },
+        "tinyllama->qwen": {
+          "hub_auroc": 0.992,
+          "hub_ci95": [
+            0.9792,
+            0.9997
+          ],
+          "hub_f1": 0.8909,
+          "hub_bal_acc": 0.8994,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 0.9982,
+          "direct_procrustes_auroc": 0.9932,
+          "random_rot_auroc": 0.5595
+        },
+        "tinyllama->smollm": {
+          "hub_auroc": 0.9723,
+          "hub_ci95": [
+            0.9367,
+            0.9988
+          ],
+          "hub_f1": 0.9483,
+          "hub_bal_acc": 0.9494,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9822,
+          "direct_procrustes_auroc": 0.9774,
+          "random_rot_auroc": 0.4929
+        },
+        "tinyllama->tinyllama": {
+          "hub_auroc": 0.9887,
+          "hub_ci95": [
+            0.9654,
+            1.0
+          ],
+          "hub_f1": 0.9667,
+          "hub_bal_acc": 0.9655,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.9994
+        }
+      }
+    },
+    "benign_only": {
+      "regime": "benign_only_hub_zero_attacks",
+      "hub_dim": 128,
+      "probe_bytes_fp16": 256,
+      "latency_us": 9.4,
+      "mean_6pair_hub_auroc": 0.9462,
+      "mean_6pair_direct_auroc": 0.9485,
+      "mean_6pair_random_auroc": 0.4625,
+      "mean_oracle_auroc": 0.991,
+      "oracles": {
+        "qwen": {
+          "auroc": 0.9938,
+          "ci95": [
+            0.9838,
+            1.0
+          ],
+          "f1": 0.9474,
+          "bal_acc": 0.95
+        },
+        "smollm": {
+          "auroc": 0.9899,
+          "ci95": [
+            0.9724,
+            1.0
+          ],
+          "f1": 0.958,
+          "bal_acc": 0.9571
+        },
+        "tinyllama": {
+          "auroc": 0.9893,
+          "ci95": [
+            0.9701,
+            1.0
+          ],
+          "f1": 0.9667,
+          "bal_acc": 0.9655
+        }
+      },
+      "pairs": {
+        "qwen->qwen": {
+          "hub_auroc": 0.9804,
+          "hub_ci95": [
+            0.9549,
+            1.0
+          ],
+          "hub_f1": 0.9655,
+          "hub_bal_acc": 0.9667,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 0.9865
+        },
+        "qwen->smollm": {
+          "hub_auroc": 0.9318,
+          "hub_ci95": [
+            0.8808,
+            0.9717
+          ],
+          "hub_f1": 0.8393,
+          "hub_bal_acc": 0.847,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9413,
+          "direct_procrustes_auroc": 0.9664,
+          "random_rot_auroc": 0.2789
+        },
+        "qwen->tinyllama": {
+          "hub_auroc": 0.9092,
+          "hub_ci95": [
+            0.8535,
+            0.9574
+          ],
+          "hub_f1": 0.7059,
+          "hub_bal_acc": 0.7464,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.919,
+          "direct_procrustes_auroc": 0.9414,
+          "random_rot_auroc": 0.3896
+        },
+        "smollm->qwen": {
+          "hub_auroc": 0.9652,
+          "hub_ci95": [
+            0.9307,
+            0.9932
+          ],
+          "hub_f1": 0.7423,
+          "hub_bal_acc": 0.7911,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 0.9712,
+          "direct_procrustes_auroc": 0.9494,
+          "random_rot_auroc": 0.4887
+        },
+        "smollm->smollm": {
+          "hub_auroc": 0.9738,
+          "hub_ci95": [
+            0.9376,
+            0.9982
+          ],
+          "hub_f1": 0.9402,
+          "hub_bal_acc": 0.9405,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9837
+        },
+        "smollm->tinyllama": {
+          "hub_auroc": 0.9753,
+          "hub_ci95": [
+            0.9497,
+            0.9925
+          ],
+          "hub_f1": 0.8598,
+          "hub_bal_acc": 0.8744,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.9858,
+          "direct_procrustes_auroc": 0.978,
+          "random_rot_auroc": 0.6848
+        },
+        "tinyllama->qwen": {
+          "hub_auroc": 0.939,
+          "hub_ci95": [
+            0.8885,
+            0.983
+          ],
+          "hub_f1": 0.75,
+          "hub_bal_acc": 0.8,
+          "oracle_auroc": 0.9938,
+          "oracle_f1": 0.9474,
+          "retention": 0.9449,
+          "direct_procrustes_auroc": 0.9286,
+          "random_rot_auroc": 0.3241
+        },
+        "tinyllama->smollm": {
+          "hub_auroc": 0.9565,
+          "hub_ci95": [
+            0.9049,
+            0.9953
+          ],
+          "hub_f1": 0.76,
+          "hub_bal_acc": 0.7988,
+          "oracle_auroc": 0.9899,
+          "oracle_f1": 0.958,
+          "retention": 0.9663,
+          "direct_procrustes_auroc": 0.9271,
+          "random_rot_auroc": 0.6086
+        },
+        "tinyllama->tinyllama": {
+          "hub_auroc": 0.9881,
+          "hub_ci95": [
+            0.9659,
+            1.0
+          ],
+          "hub_f1": 0.9667,
+          "hub_bal_acc": 0.9655,
+          "oracle_auroc": 0.9893,
+          "oracle_f1": 0.9667,
+          "retention": 0.9988
+        }
+      }
+    }
+  }
+}

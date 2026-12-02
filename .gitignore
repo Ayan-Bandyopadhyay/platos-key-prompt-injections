@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+artifacts/
+artifacts_v2/
+artifacts_qa/
+artifacts_guard/
+*.npz
+*.safetensors
